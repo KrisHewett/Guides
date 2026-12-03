@@ -318,7 +318,7 @@ Use **official SA Health logo only from approved sources**.
     "#E2F2F9",
     "#CBD2D7"
 ],
-dataColors:[
+"dataColors":[
 "#006A9D",
 "#00304F",
 "#de763e",
@@ -342,26 +342,7 @@ dataColors:[
 "Background Elements": ["#E2F2F9"],
 "Secondary Background elements": ["#B4D3E8"],
 
-"General": [
-    "Arial",
-    11,
-    "#000000"
-  ],
-"Title": [
-    "Arial Black",
-    13,
-    "#202F3B"
-  ],
-"Cards&Kpis": [
-    "Arial Black",
-    19,
-    "#006A9D"
-  ],
-"Tab Headers": [
-    "Arial Black",
-    15,
-    "#FFFFFF"
-  ],
+
 
 "Background":"#E2F2F9",
 "Border": [
@@ -403,76 +384,82 @@ dataColors:[
   "Font&IconColour":"#FFFFFF",
   "FontSize":11
   ],
-}
-
-
-}
-```
-
-
-
----
-
-### Power BI Schema
-
-```JSON
-{
   "textClasses": {
+    "General": {
+      "fontFace": "Arial",
+      "fontSize": 11,
+      "color": "#000000"
+      },
+    "Title": {
+      "fontFace": "'Arial Black'",
+      "fontSize": 13,
+      "color": "#202F3B"
+      },
+    "Cards&Kpis": {
+      "fontFace": "Arial Black",
+      "fontSize": 19,
+      "color": "#006A9D"
+      },
+    "Tab Headers": {
+      "fontFace": "Arial Black",
+      "fontSize": 15,
+      "color": "#FFFFFF"
+      },
     "title": {
       "fontFace": "DIN",
       "fontSize": 15,
       "color": "#202F3B"
-    },
+      },
     "label": {
       "fontFace": "Segoe UI",
       "fontSize": 13,
       "color": "#202F3B"
-    },
+      },
     "callout": {
       "fontFace": "DIN",
       "fontSize": 26,
       "color": "#006A9D"
-    },
+      },
     "header": {
       "fontFace": "Segoe UI Semibold",
       "fontSize": 15,
       "color": "#202F3B"
-    },
+      },
     "largeTitle": {
       "fontFace": "DIN",
       "fontSize": 23,
       "color": "#006A9D"
-    },
+      },
     "boldLabel": {
       "fontFace": "Segoe UI Bold",
       "fontSize": 13,
       "color": "#202F3B"
-    },
+      },
     "largeLabel": {
       "fontFace": "Segoe UI",
       "fontSize": 15,
       "color": "#202F3B"
-    },
+      },
     "largeLightLabel": {
       "fontFace": "Segoe UI",
       "fontSize": 15,
       "color": "#64727D"
-    },
+      },
     "lightLabel": {
       "fontFace": "Segoe UI",
       "fontSize": 13,
       "color": "#64727D"
-    },
+      },
     "semiboldLabel": {
       "fontFace": "Segoe UI Semibold",
       "fontSize": 13,
       "color": "#202F3B"
-    },
+      },
     "smallLabel": {
       "fontFace": "Segoe UI",
       "fontSize": 11,
       "color": "#202F3B"
-    },
+      },
     "smallLightLabel": {
       "fontFace": "Segoe UI",
       "fontSize": 11,
